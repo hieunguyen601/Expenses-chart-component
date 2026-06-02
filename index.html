@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Expenses chart component</title>
+  </head>
+  <body>
+    <div class="card__header">
+      <div class="balance">
+        <p class="balance__label">My balance</p>
+        <p class="balance__amount">$<span>921.48</span></p>
+      </div>
+      <img src="./images/logo.svg" alt="logo" />
+    </div>
+    <div class="card">
+      <div class="spending">
+        <p class="spending__title">Spending - Last 7 days</p>
+        <div class="chart-bar">
+          <div class="monday-bar">
+            <p id="amount1"></p>
+          </div>
+          <div class="tuesday-bar">
+            <p id="amount2"></p>
+          </div>
+          <div class="wednesday-bar">
+            <p id="amount3"></p>
+          </div>
+          <div class="thursday-bar">
+            <p id="amount4"></p>
+          </div>
+          <div class="friday-bar">
+            <p id="amount5"></p>
+          </div>
+          <div class="saturday-bar">
+            <p id="amount6"></p>
+          </div>
+          <div class="sunday-bar">
+            <p id="amount7"></p>
+          </div>
+        </div>
+
+        <div class="chart-bar__labels">
+          <p>mon</p>
+          <p>tue</p>
+          <p>wed</p>
+          <p>thu</p>
+          <p>fri</p>
+          <p>sat</p>
+          <p>sun</p>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="card__footer">
+        <div class="total">
+          <p class="total__label">Total this month</p>
+          <p class="total__amount">$<span>478.33</span></p>
+        </div>
+        <div class="comparison">
+          <p class="comparison__value">+2.4%</p>
+          <p class="comparison__label">from last month</p>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="./script.js"></script>
+  </body>
+</html>
